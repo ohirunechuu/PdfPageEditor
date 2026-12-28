@@ -147,12 +147,13 @@ PDF全体を確認しながら、必要な編集をひとつのアプリで行�
 
 本アプリに関する不具合報告、ご意見、ご要望は下記までお願いいたします。  
 
-個人利用は完全無料です。ぜひお気軽にお試しください。気に入っていただけましたら、シェアしていただけると嬉しいです。  
+個人利用は完全無料です。ぜひお気軽にお試しください。気に入っていただけましたら、SNSで紹介してください。  
 
 商用利用については別途ライセンスが必要となります。ご利用を検討される場合は、事前にお問い合わせください。  
 
 おひるねちゅう  
 
-Vector：https://www.vector.co.jp/vpack/browse/person/an064169.html  
-X：https://x.com/kyuukeicyuu  
-Email：ohirunechuu＠outlook.jp（＠を半角の@に変換してください）  
+BOOTH: https://ohirunechuu.booth.pm/  
+Vector： https://www.vector.co.jp/vpack/browse/person/an064169.html  
+X：https: //x.com/kyuukeicyuu  
+Email： ohirunechuu＠outlook.jp（＠を半角の@に変換してください）  
