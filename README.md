@@ -1,5 +1,7 @@
 # PDF編集！
 
+*PDF Editor for Windows: organize pages, add text, images and shapes, edit annotations and comments, sign and stamp PDFs.*  
+
 - ダウンロード: [Releases](https://github.com/ohirunechuu/PdfPageEditor/releases) から `PdfPageEditor.zip` をダウンロードしてください。  
 - [BOOTH](https://ohirunechuu.booth.pm/) でも配布しています。  
 - ソースコードは公開していません。このページは配布と説明のためのものです。  
